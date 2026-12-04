@@ -8,6 +8,13 @@ description: Plan or operate branch hierarchies that integrate individual implem
 Use this skill when planning or operating a workflow that integrates implementation-plan pull requests into independent stream branches, then integrates completed streams into a stable branch.
 This skill selects branch and integration boundaries. Existing repository workflows own branch names, Git operations, pull-request creation, plan execution, and CI test selection.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 計画 | 実装系統のブランチ構成と依存関係を計画する |
+| 運用・保守 | 実装系統のブランチと PR の統合先を管理する |
+
 ## Select integration branches
 
 - Use the repository's existing stable branch as the final integration target.
